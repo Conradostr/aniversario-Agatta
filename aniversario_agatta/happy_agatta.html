@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Agatta!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="hearts-container" id="heartsContainer"></div>
+    <div class="lilies-container" id="liliesContainer"></div>
+
+    <header>
+        <div class="terminal-header">
+            <h1>Feliz Aniversário, Agatta! 🎂</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="mensagem">
+            <h2>// Mensagem de Parabéns</h2>
+            <div id="typewriter"></div>
+        </section>
+
+        <section id="frontend">
+            <h2>// Tecnologias Front-end 💻</h2>
+            <div class="tech-grid">
+                <div class="tech-card"><div class="tech-icon">📄</div><div class="tech-name">HTML5</div></div>
+                <div class="tech-card"><div class="tech-icon">🎨</div><div class="tech-name">CSS3</div></div>
+                <div class="tech-card"><div class="tech-icon">⚡</div><div class="tech-name">JavaScript</div></div>
+                <div class="tech-card"><div class="tech-icon">⚛️</div><div class="tech-name">React</div></div>
+                <div class="tech-card"><div class="tech-icon">💅</div><div class="tech-name">Styled</div></div>
+                <div class="tech-card"><div class="tech-icon">📱</div><div class="tech-name">Responsivo</div></div>
+            </div>
+        </section>
+
+        <section id="database">
+            <h2>// Banco de Dados 🗄️</h2>
+            <div class="db-section">
+                <div class="db-header">
+                    <span class="db-dot red"></span>
+                    <span class="db-dot yellow"></span>
+                    <span class="db-dot green"></span>
+                    <span class="db-title">query_aniversario_agatta.sql</span>
+                </div>
+                <div class="sql-query">
+                    <span class="sql-comment">-- Selecionando todos os motivos de alegria para Agatta</span><br>
+                    <span class="sql-keyword">SELECT</span> amor, sucesso, felicidade, saúde<br>
+                    <span class="sql-keyword">FROM</span> universo<br>
+                    <span class="sql-keyword">WHERE</span> destinatário = <span class="sql-string">'Agatta'</span><br>
+                    <span class="sql-keyword">AND</span> data = <span class="sql-string">'2026-04-18'</span><br>
+                    <span class="sql-keyword">ORDER BY</span> quantidade <span class="sql-keyword">DESC</span>;<br><br>
+                    <span class="sql-comment">-- Resultado: ∞ linhas afetadas</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="bts-gallery">
+            <h2>// Os 7 Membros do BTS 💜</h2>
+            <div class="bts-gallery">
+                <div class="bts-card" onclick="showMessage(0)">
+                    <img src="./img/Namjoon.jpg" alt="RM">
+                    <div class="member-name">RM (Kim Namjoon)</div>
+                    <div class="hidden-message" id="msg0"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(0)">×</span><p>💜 Líder e rapper principal!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(1)">
+                    <img src="./img/Jin.jpg" alt="Jin">
+                    <div class="member-name">Jin (Kim Seokjin)</div>
+                    <div class="hidden-message" id="msg1"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(1)">×</span><p>✨ Worldwide Handsome!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(2)">
+                    <img src="./img/Yoongi.jpg" alt="Suga">
+                    <div class="member-name">Suga (Min Yoongi)</div>
+                    <div class="hidden-message" id="msg2"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(2)">×</span><p>🎤 Agust D!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(3)">
+                    <img src="./img/JHOPE.jpg" alt="J-Hope">
+                    <div class="member-name">J-Hope (Jung Hoseok)</div>
+                    <div class="hidden-message" id="msg3"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(3)">×</span><p>☀️ O mais energético!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(4)">
+                    <img src="./img/Jimin.jpg" alt="Jimin">
+                    <div class="member-name">Jimin (Park Jimin)</div>
+                    <div class="hidden-message" id="msg4"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(4)">×</span><p>💫 O Mochi!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(5)">
+                    <img src="./img/V.jpg" alt="V">
+                    <div class="member-name">V (Kim Taehyung)</div>
+                    <div class="hidden-message" id="msg5"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(5)">×</span><p>🎭 O Alien!</p></div>
+                </div>
+                <div class="bts-card" onclick="showMessage(6)">
+                    <img src="./img/Jungkook.jpg" alt="Jungkook">
+                    <div class="member-name">Jungkook (Jeon Jungkook)</div>
+                    <div class="hidden-message" id="msg6"><span class="close-msg" onclick="event.stopPropagation(); hideMessage(6)">×</span><p>🐰 Golden Maknae!</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>// Quiz: Quão ARMY você é? 🎯</h2>
+            <div class="quiz-container">
+                <p class="quiz-question" id="question">Qual é o nome do fandom do BTS?</p>
+                <div class="quiz-options" id="options">
+                    <button class="quiz-btn" onclick="checkAnswer(0)">ARMY</button>
+                    <button class="quiz-btn" onclick="checkAnswer(1)">BTS</button>
+                    <button class="quiz-btn" onclick="checkAnswer(2)">K-Pop</button>
+                    <button class="quiz-btn" onclick="checkAnswer(3)">VIPS</button>
+                </div>
+                <p class="quiz-result" id="result">🎉 Você acertou! Você é uma ARMY de verdade!</p>
+            </div>
+        </section>
+
+        <section id="birthday-card">
+            <h2>// Cartão de Aniversário VIP 💳</h2>
+            <div class="birthday-card">
+                <div class="card-chip"></div>
+                <div class="card-number">**** **** **** 0718</div>
+                <div class="card-details">
+                    <div><div class="card-label">Validade</div><div class="card-value">04/27</div></div>
+                    <div><div class="card-label">Tipo</div><div class="card-value">ARMY</div></div>
+                </div>
+                <div class="card-name">Agatta</div>
+                <div class="card-logo">💜</div>
+            </div>
+            <p class="card-message">Este cartão não tem limite de amor e felicidade!! 🎉</p>
+        </section>
+
+        <button class="celebrate-btn" onclick="celebrate()">🎉 CELEBRAR! 🎉</button>
+        <button class="lilies-btn" id="liliesBtn" onclick="growLilies()">🌸 Plantar Lírios</button>
+    </main>
+
+    <footer>
+        <p>Feito com <span>❤️</span> e <span>💜</span> por um amigo programador</p>
+        <p>// Keep coding and stanning BTS ✨</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
